@@ -447,7 +447,7 @@ footer{text-align:center;color:var(--soft);font-size:14px;padding:28px 18px 40px
   ['mariaeugenia','Maria Eugenia L.','Tudo o que eu comia me deixava cansada, mas depois que comecei a usar as receitas, me sinto muito melhor. São práticas, variadas e me ajudam a manter a energia o dia todo.'],
   ['sofia','Sofía G.','Meu nutricionista não acreditava que eram receitas tão simples e gostosas! Me ajudou a manter a alimentação em dia, com opções práticas e equilibradas.']
  ];
- document.getElementById('reviews').innerHTML=R.map(([f,n,t])=>`<article class="rv"><img src="img/t-${f}.jpg?v=2?v=2" alt="Prato preparado por ${n}" loading="lazy"><div><b>${n}</b><span class="stars" aria-label="5 estrelas">★★★★★</span><p>${t}</p></div></article>`).join('');
+ document.getElementById('reviews').innerHTML=R.map(([f,n,t])=>`<article class="rv"><img src="img/t-${f}.jpg?v=2" alt="Prato preparado por ${n}" loading="lazy"><div><b>${n}</b><span class="stars" aria-label="5 estrelas">★★★★★</span><p>${t}</p></div></article>`).join('');
 }
 </script>
 </body>
