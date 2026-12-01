@@ -1,7 +1,7 @@
-# Prato Leve – Receitas
+# Prato Leve
 
-Site estático com 120 receitas anti-inflamatórias (café da manhã, almoço e jantar).
+Site estático hospedado na Vercel.
 
-- `index.html` – página completa (receitas, busca, filtros e favoritas)
-- `img/` – fotos das receitas
-- `vercel.json` – configuração de cache das imagens na Vercel
+- `index.html` + `img/` – página de vendas (endereço principal `/`)
+- `receitas/` – aplicativo com as 120 receitas anti-inflamatórias, busca, filtros e favoritas (`/receitas/`)
+- `vercel.json` – URLs limpas, barra no final dos endereços e cache das imagens
